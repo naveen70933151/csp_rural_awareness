@@ -1,0 +1,457 @@
+{
+  "portals": [
+    {
+      "id": "meebhoomi",
+      "name": "Meebhoomi",
+      "nameInTelugu": "మీభూమి",
+      "description": "Andhra Pradesh Land Records Management System providing comprehensive land-related services to citizens",
+      "descriptionInTelugu": "పౌరులకు సమగ్ర భూమి సంబంధిత సేవలను అందించే ఆంధ్రప్రదేశ్ భూమి రికార్డుల నిర్వహణ వ్యవస్థ",
+      "officialUrl": "https://webland.ap.gov.in",
+      "category": "land_records",
+      "services": [
+        {
+          "id": "meebhoomi_li_adangal",
+          "name": "Li Adangal",
+          "nameInTelugu": "లీ అదంగాల్",
+          "description": "Village-wise land record register showing complete details of land ownership, cultivation rights, and revenue information",
+          "descriptionInTelugu": "భూమి యాజమాన్యం, సాగు హక్కులు మరియు రెవెన్యూ సమాచారం యొక్క పూర్తి వివరాలను చూపించే గ్రామ వారీ భూమి రికార్డు రిజిస్టర్",
+          "requiredDocuments": [
+            "Survey Number",
+            "Village Name",
+            "District Name",
+            "Mobile Number for SMS alerts"
+          ],
+          "requiredDocumentsInTelugu": [
+            "సర్వే నంబర్",
+            "గ్రామ పేరు",
+            "జిల్లా పేరు",
+            "SMS అలర్ట్‌ల కోసం మొబైల్ నంబర్"
+          ],
+          "difficulty": "easy",
+          "estimatedTime": 10,
+          "isOnlineOnly": true,
+          "process": [
+            {
+              "stepNumber": 1,
+              "title": "Visit Meebhoomi Portal",
+              "titleInTelugu": "మీభూమి పోర్టల్‌ను సందర్శించండి",
+              "description": "Go to webland.ap.gov.in and click on 'Li Adangal' option",
+              "descriptionInTelugu": "webland.ap.gov.in కు వెళ్లి 'లీ అదంగాల్' ఎంపికపై క్లిక్ చేయండి",
+              "tips": [
+                "Use Chrome or Firefox browser for best experience",
+                "Ensure stable internet connection"
+              ],
+              "tipsInTelugu": [
+                "ఉత్తమ అనుభవం కోసం Chrome లేదా Firefox బ్రౌజర్‌ను ఉపయోగించండి",
+                "స్థిర ఇంటర్నెట్ కనెక్షన్‌ను నిర్ధారించుకోండి"
+              ]
+            },
+            {
+              "stepNumber": 2,
+              "title": "Enter Land Details",
+              "titleInTelugu": "భూమి వివరాలను నమోదు చేయండి",
+              "description": "Select district, mandal, village and enter survey number",
+              "descriptionInTelugu": "జిల్లా, మండలం, గ్రామం ఎంచుకుని సర్వే నంబర్ నమోదు చేయండి",
+              "tips": [
+                "Double-check survey number for accuracy",
+                "Use exact village name as per revenue records"
+              ],
+              "tipsInTelugu": [
+                "ఖచ్చితత్వం కోసం సర్వే నంబర్‌ను రెండుసార్లు తనిఖీ చేయండి",
+                "రెవెన్యూ రికార్డుల ప్రకారం ఖచ్చితమైన గ్రామ పేరును ఉపయోగించండి"
+              ]
+            },
+            {
+              "stepNumber": 3,
+              "title": "View Li Adangal",
+              "titleInTelugu": "లీ అదంగాల్‌ను చూడండి",
+              "description": "Review the land record details and download if needed",
+              "descriptionInTelugu": "భూమి రికార్డు వివరాలను సమీక్షించండి మరియు అవసరమైతే డౌన్‌లోడ్ చేయండి",
+              "tips": [
+                "Save the document as PDF for future reference",
+                "Check all ownership details carefully"
+              ],
+              "tipsInTelugu": [
+                "భవిష్యత్ సూచన కోసం పత్రాన్ని PDF గా సేవ్ చేయండి",
+                "అన్ని యాజమాన్య వివరాలను జాగ్రత్తగా తనిఖీ చేయండి"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meebhoomi_ror_1b",
+          "name": "ROR-1B (Record of Rights)",
+          "nameInTelugu": "ఆర్‌ఒআర్-1బి (హక్కుల రికార్డు)",
+          "description": "Official land ownership document showing legal rights, encumbrances, and survey details of the land",
+          "descriptionInTelugu": "భూమి యొక్క చట్టపరమైన హక్కులు, అనుబంధాలు మరియు సర్వే వివరాలను చూపించే అధికారిక భూమి యాజమాన్య పత్రం",
+          "requiredDocuments": [
+            "Survey Number",
+            "Sub Division Number",
+            "Village Code",
+            "Aadhaar Number (optional)"
+          ],
+          "requiredDocumentsInTelugu": [
+            "సర్వే నంబర్",
+            "ఉప విభాగ నంబర్",
+            "గ్రామ కోడ్",
+            "ఆధార్ నంబర్ (ఐచ్ఛికం)"
+          ],
+          "difficulty": "medium",
+          "estimatedTime": 15,
+          "isOnlineOnly": true,
+          "process": [
+            {
+              "stepNumber": 1,
+              "title": "Access ROR-1B Service",
+              "titleInTelugu": "ROR-1B సేవను యాక్సెస్ చేయండి",
+              "description": "Navigate to Meebhoomi portal and select ROR-1B option",
+              "descriptionInTelugu": "మీభూమి పోర్టల్‌కు వెళ్లి ROR-1B ఎంపికను ఎంచుకోండి",
+              "tips": [
+                "Keep your land documents ready for reference",
+                "Note down the exact survey subdivisions"
+              ],
+              "tipsInTelugu": [
+                "సూచన కోసం మీ భూమి పత్రాలను సిద్ధంగా ఉంచండి",
+                "ఖచ్చితమైన సర్వే ఉపవిభాగాలను గుర్తు చేసుకోండి"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "meebhoomi_pattadar_passbook",
+          "name": "Pattadar Passbook",
+          "nameInTelugu": "పట్టాదార్ పాస్‌బుక్",
+          "description": "Digital Pattadar Passbook containing ownership proof, land extent, survey details and mutation history",
+          "descriptionInTelugu": "యాజమాన్య రుజువు, భూమి విస్తీర్ణం, సర్వే వివరాలు మరియు మ్యుటేషన్ చరిత్ర కలిగిన డిజిటల్ పట్టాదార్ పాస్‌బుక్",
+          "requiredDocuments": ["Aadhaar Number", "Pattadar Passbook Number", "Survey Number"],
+          "requiredDocumentsInTelugu": ["ఆధార్ నంబర్", "పట్టాదార్ పాస్‌బుక్ నంబర్", "సర్వే నంబర్"],
+          "difficulty": "easy",
+          "estimatedTime": 10,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "meebhoomi_village_map",
+          "name": "Village Map / FMB",
+          "nameInTelugu": "గ్రామ మ్యాప్ / FMB",
+          "description": "View Field Measurement Book (FMB) sketch showing exact boundaries, adjacent surveys and land measurements",
+          "descriptionInTelugu": "ఖచ్చితమైన సరిహద్దులు, ప్రక్కనే ఉన్న సర్వేలు మరియు భూమి కొలతలు చూపించే ఫీల్డ్ మెజర్‌మెంట్ బుక్ (FMB)",
+          "requiredDocuments": ["Survey Number", "Village Name", "District Name"],
+          "requiredDocumentsInTelugu": ["సర్వే నంబర్", "గ్రామ పేరు", "జిల్లా పేరు"],
+          "difficulty": "easy",
+          "estimatedTime": 5,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "meebhoomi_aadhaar_link",
+          "name": "Aadhaar-Land Linking",
+          "nameInTelugu": "ఆధార్-భూమి లింకింగ్",
+          "description": "Link your Aadhaar number with land records for seamless access to government schemes and subsidies",
+          "descriptionInTelugu": "ప్రభుత్వ పథకాలు మరియు రాయితీలకు అందుబాటు కోసం మీ ఆధార్ నంబర్‌ను భూమి రికార్డులతో లింక్ చేయండి",
+          "requiredDocuments": ["Aadhaar Card", "Land Documents", "Mobile Number linked to Aadhaar"],
+          "requiredDocumentsInTelugu": ["ఆధార్ కార్డు", "భూమి పత్రాలు", "ఆధార్‌కు లింక్ చేసిన మొబైల్ నంబర్"],
+          "difficulty": "medium",
+          "estimatedTime": 15,
+          "isOnlineOnly": false,
+          "process": []
+        }
+      ],
+      "officialLogoUrl": "https://meebhoomi.ap.gov.in/images/aplogo.png"
+    },
+    {
+      "id": "pmkisan",
+      "name": "PM Kisan",
+      "nameInTelugu": "పిఎం కిసాన్",
+      "description": "Pradhan Mantri Kisan Samman Nidhi Scheme providing financial assistance to small and marginal farmers",
+      "descriptionInTelugu": "చిన్న మరియు ఉపాంత రైతులకు ఆర్థిక సహాయం అందించే ప్రధానమంత్రి కిసాన్ సమ్మాన్ నిధి పథకం",
+      "officialUrl": "https://pmkisan.gov.in",
+      "category": "agriculture",
+      "services": [
+        {
+          "id": "pmkisan_registration",
+          "name": "Farmer Registration",
+          "nameInTelugu": "రైతు రిజిస్ట్రేషన్",
+          "description": "Register as a beneficiary farmer to receive Rs. 6000 annual financial assistance under PM Kisan scheme",
+          "descriptionInTelugu": "పిఎం కిసాన్ పథకం కింద రూ. 6000 వార్షిక ఆర్థిక సహాయం పొందడానికి లబ్ధిదారు రైతుగా నమోదు చేసుకోండి",
+          "requiredDocuments": [
+            "Aadhaar Card",
+            "Bank Account Details",
+            "Land Ownership Documents (Patta/Title Deed)",
+            "Mobile Number",
+            "Passport Size Photo"
+          ],
+          "requiredDocumentsInTelugu": [
+            "ఆధార్ కార్డు",
+            "బ్యాంకు ఖాతా వివరాలు",
+            "భూమి యాజమాన్య పత్రాలు (పట్టా/టైటిల్ డీడ్)",
+            "మొబైల్ నంబర్",
+            "పాస్‌పోర్ట్ సైజ్ ఫోటో"
+          ],
+          "difficulty": "medium",
+          "estimatedTime": 30,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "pmkisan_status",
+          "name": "Beneficiary Status Check",
+          "nameInTelugu": "లబ్ధిదారుల స్థితి తనిఖీ",
+          "description": "Check your PM Kisan application status, payment history, and account verification details",
+          "descriptionInTelugu": "మీ పిఎం కిసాన్ దరఖాస్తు స్థితి, చెల్లింపు చరిత్ర మరియు ఖాతా ధృవీకరణ వివరాలను తనిఖీ చేయండి",
+          "requiredDocuments": [
+            "Aadhaar Number",
+            "Mobile Number",
+            "Bank Account Number",
+            "Registration Number (if available)"
+          ],
+          "requiredDocumentsInTelugu": [
+            "ఆధార్ నంబర్",
+            "మొబైల్ నంబర్",
+            "బ్యాంకు ఖాతా నంబర్",
+            "రిజిస్ట్రేషన్ నంబర్ (అందుబాటులో ఉంటే)"
+          ],
+          "difficulty": "easy",
+          "estimatedTime": 5,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "pmkisan_ekyc",
+          "name": "e-KYC Verification",
+          "nameInTelugu": "ఇ-KYC ధృవీకరణ",
+          "description": "Complete mandatory e-KYC through Aadhaar OTP or biometric verification to continue receiving PM Kisan benefits",
+          "descriptionInTelugu": "PM కిసాన్ ప్రయోజనాలు పొందడం కొనసాగించడానికి ఆధార్ OTP లేదా బయోమెట్రిక్ ధృవీకరణ ద్వారా తప్పనిసరి ఇ-KYC పూర్తి చేయండి",
+          "requiredDocuments": ["Aadhaar Card", "Mobile Number linked to Aadhaar", "OTP"],
+          "requiredDocumentsInTelugu": ["ఆధార్ కార్డు", "ఆధార్‌కు లింక్ చేసిన మొబైల్ నంబర్", "OTP"],
+          "difficulty": "easy",
+          "estimatedTime": 10,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "pmkisan_installment_check",
+          "name": "Installment Details",
+          "nameInTelugu": "వాయిదా వివరాలు",
+          "description": "View installment history, payment dates, DBT transfer status and upcoming payment schedule for all 3 installments",
+          "descriptionInTelugu": "3 వాయిదాల చెల్లింపు చరిత్ర, చెల్లింపు తేదీలు, DBT బదిలీ స్థితి మరియు రాబోయే చెల్లింపు షెడ్యూల్ చూడండి",
+          "requiredDocuments": ["Aadhaar Number or Mobile Number"],
+          "requiredDocumentsInTelugu": ["ఆధార్ నంబర్ లేదా మొబైల్ నంబర్"],
+          "difficulty": "easy",
+          "estimatedTime": 5,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "pmkisan_correction",
+          "name": "Name/Account Correction",
+          "nameInTelugu": "పేరు/ఖాతా సవరణ",
+          "description": "Request correction in farmer name, Aadhaar details, or bank account information in PM Kisan records",
+          "descriptionInTelugu": "PM కిసాన్ రికార్డులలో రైతు పేరు, ఆధార్ వివరాలు లేదా బ్యాంకు ఖాతా సమాచారంలో సవరణ",
+          "requiredDocuments": ["Aadhaar Card", "Bank Passbook", "Correct details document"],
+          "requiredDocumentsInTelugu": ["ఆధార్ కార్డు", "బ్యాంకు పాస్‌బుక్", "సరైన వివరాల పత్రం"],
+          "difficulty": "medium",
+          "estimatedTime": 20,
+          "isOnlineOnly": false,
+          "process": []
+        }
+      ],
+      "officialLogoUrl": "https://pmkisan.gov.in/Images/pmkisan-logo.png"
+    },
+    {
+      "id": "pmfby",
+      "name": "PMFBY",
+      "nameInTelugu": "పిఎంఎఫ్‌బివై",
+      "description": "Pradhan Mantri Fasal Bima Yojana providing crop insurance coverage against natural calamities",
+      "descriptionInTelugu": "ప్రకృతి వైపరీత్యాలకు వ్యతిరేకంగా పంట బీమా కవరేజీని అందించే ప్రధానమంత్రి ఫసల్ బీమా యోజన",
+      "officialUrl": "https://pmfby.gov.in",
+      "category": "insurance",
+      "services": [
+        {
+          "id": "pmfby_insurance",
+          "name": "Crop Insurance Registration",
+          "nameInTelugu": "పంట బీమా రిజిస్ట్రేషన్",
+          "description": "Register for crop insurance to protect your crops against weather-related losses and natural disasters",
+          "descriptionInTelugu": "వాతావరణ సంబంధిత నష్టాలు మరియు ప్రకృతి వైపరీత్యాల నుండి మీ పంటలను రక్షించడానికి పంట బీమా కోసం నమోదు చేసుకోండి",
+          "requiredDocuments": [
+            "Aadhaar Card",
+            "Land Documents (Patta/Lease Agreement)",
+            "Bank Account Details",
+            "Crop Details (Type, Area, Season)",
+            "Sowing Certificate from Village Officer"
+          ],
+          "requiredDocumentsInTelugu": [
+            "ఆధార్ కార్డు",
+            "భూమి పత్రాలు (పట్టా/లీజు ఒప్పందం)",
+            "బ్యాంకు ఖాతా వివరాలు",
+            "పంట వివరాలు (రకం, విస్తీర్ణం, సీజన్)",
+            "గ్రామ అధికారి నుండి విత్తన సర్టిఫికేట్"
+          ],
+          "difficulty": "hard",
+          "estimatedTime": 45,
+          "isOnlineOnly": false,
+          "process": []
+        },
+        {
+          "id": "pmfby_claim",
+          "name": "Insurance Claim Process",
+          "nameInTelugu": "బీమా క్లెయిమ్ ప్రక్రియ",
+          "description": "File insurance claim for crop damage due to natural calamities, pests, or diseases",
+          "descriptionInTelugu": "ప్రకృతి వైపరీత్యాలు, చీడపీడలు లేదా వ్యాధుల కారణంగా పంట నష్టం కోసం బీమా క్లెయిమ్ దాఖలు చేయండి",
+          "requiredDocuments": [
+            "Policy Number",
+            "Crop Damage Photos",
+            "Village Revenue Officer Certificate",
+            "Weather Report (if applicable)",
+            "Bank Account Details"
+          ],
+          "requiredDocumentsInTelugu": [
+            "పాలసీ నంబర్",
+            "పంట నష్ట ఫోటోలు",
+            "గ్రామ రెవెన్యూ అధికారి సర్టిఫికేట్",
+            "వాతావరణ నివేదిక (వర్తిస్తే)",
+            "బ్యాంకు ఖాతా వివరాలు"
+          ],
+          "difficulty": "hard",
+          "estimatedTime": 60,
+          "isOnlineOnly": false,
+          "process": []
+        },
+        {
+          "id": "pmfby_premium_calc",
+          "name": "Premium Calculator",
+          "nameInTelugu": "ప్రీమియం కాలిక్యులేటర్",
+          "description": "Calculate crop insurance premium based on crop type, area sown, and season with farmer share details",
+          "descriptionInTelugu": "పంట రకం, విత్తిన విస్తీర్ణం మరియు సీజన్ ఆధారంగా పంట బీమా ప్రీమియం లెక్కించండి",
+          "requiredDocuments": ["Crop Details", "Area in hectares", "Season (Kharif/Rabi)"],
+          "requiredDocumentsInTelugu": ["పంట వివరాలు", "హెక్టార్లలో విస్తీర్ణం", "సీజన్ (ఖరీఫ్/రబీ)"],
+          "difficulty": "easy",
+          "estimatedTime": 5,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "pmfby_crop_loss_report",
+          "name": "Crop Loss Reporting",
+          "nameInTelugu": "పంట నష్ట నివేదన",
+          "description": "Report crop loss within 72 hours of calamity through app or helpline for quick claim processing",
+          "descriptionInTelugu": "త్వరిత క్లెయిమ్ ప్రాసెసింగ్ కోసం విపత్తు 72 గంటల్లోపు పంట నష్టాన్ని యాప్ లేదా హెల్ప్‌లైన్ ద్వారా నివేదించండి",
+          "requiredDocuments": ["Policy Number", "GPS Location", "Photos of damaged crop", "Date of occurrence"],
+          "requiredDocumentsInTelugu": ["పాలసీ నంబర్", "GPS స్థానం", "దెబ్బతిన్న పంట ఫోటోలు", "సంభవించిన తేదీ"],
+          "difficulty": "medium",
+          "estimatedTime": 15,
+          "isOnlineOnly": true,
+          "process": []
+        }
+      ],
+      "officialLogoUrl": "https://pmfby.gov.in/assets/img/logo.png"
+    },
+      "name": "APAIMS",
+      "nameInTelugu": "APAIMS",
+      "description": "AP Agriculture Information Management System - comprehensive platform for crop advisory, market prices, weather & soil health",
+      "descriptionInTelugu": "AP వ్యవసాయ సమాచార నిర్వహణ వ్యవస్థ - పంట సలహా, మార్కెట్ ధరలు, వాతావరణం & మట్టి ఆరోగ్యం",
+      "officialUrl": "https://apaims.ap.gov.in",
+      "category": "apaims",
+      "services": [
+        {
+          "id": "apaims_market_prices",
+          "name": "Market Prices & Mandi Rates",
+          "nameInTelugu": "మార్కెట్ ధరలు & మండి రేట్లు",
+          "description": "Real-time crop market prices from mandis across AP, MSP rates, Rythu Bazaar information, and price trend analysis",
+          "descriptionInTelugu": "AP అంతటా మండీల నుండి రియల్-టైమ్ పంట మార్కెట్ ధరలు, MSP రేట్లు, రైతు బజార్ సమాచారం",
+          "requiredDocuments": [
+            "No documents needed",
+            "Just select your district and market yard"
+          ],
+          "requiredDocumentsInTelugu": [
+            "పత్రాలు అవసరం లేదు",
+            "మీ జిల్లా మరియు మార్కెట్ యార్డ్ ఎంచుకోండి"
+          ],
+          "difficulty": "easy",
+          "estimatedTime": 5,
+          "isOnlineOnly": true,
+          "process": [
+            {
+              "stepNumber": 1,
+              "title": "Visit APAIMS Portal",
+              "titleInTelugu": "APAIMS పోర్టల్ సందర్శించండి",
+              "description": "Go to apaims.ap.gov.in and navigate to Market Prices section",
+              "descriptionInTelugu": "apaims.ap.gov.in కు వెళ్లి మార్కెట్ ధరల విభాగానికి వెళ్ళండి",
+              "tips": ["Check prices before selling your produce", "Compare MSP with local mandi rates"],
+              "tipsInTelugu": ["మీ ఉత్పత్తులను అమ్మడానికి ముందు ధరలు చెక్ చేయండి"]
+            },
+            {
+              "stepNumber": 2,
+              "title": "Select Market & Crop",
+              "titleInTelugu": "మార్కెట్ & పంట ఎంచుకోండి",
+              "description": "Choose your district, market yard, and crop type to view current prices",
+              "descriptionInTelugu": "ప్రస్తుత ధరలు చూడటానికి జిల్లా, మార్కెట్ యార్డ్, పంట రకం ఎంచుకోండి",
+              "tips": ["View weekly trends to decide best time to sell"],
+              "tipsInTelugu": ["అమ్మడానికి ఉత్తమ సమయం నిర్ణయించడానికి వారపు ట్రెండ్‌లు చూడండి"]
+            }
+          ]
+        },
+        {
+          "id": "apaims_weather",
+          "name": "Weather Advisory",
+          "nameInTelugu": "వాతావరణ సలహా",
+          "description": "District and mandal-level weather forecasts, crop-specific weather alerts, and SMS notification service for farmers",
+          "descriptionInTelugu": "జిల్లా మరియు మండల స్థాయి వాతావరణ అంచనాలు, పంట సంబంధిత వాతావరణ హెచ్చరికలు, SMS నోటిఫికేషన్",
+          "requiredDocuments": [
+            "Mobile Number for SMS alerts",
+            "Aadhaar (optional, for personalized advisory)"
+          ],
+          "requiredDocumentsInTelugu": [
+            "SMS అలర్ట్‌ల కోసం మొబైల్ నంబర్",
+            "ఆధార్ (ఐచ్ఛికం, వ్యక్తిగత సలహా కోసం)"
+          ],
+          "difficulty": "easy",
+          "estimatedTime": 5,
+          "isOnlineOnly": true,
+          "process": []
+        },
+        {
+          "id": "apaims_soil_health",
+          "name": "Soil Health Analysis",
+          "nameInTelugu": "మట్టి ఆరోగ్య విశ్లేషణ",
+          "description": "Access soil health card data, get fertilizer recommendations based on soil testing, and improve crop yield",
+          "descriptionInTelugu": "సాయిల్ హెల్త్ కార్డ్ డేటా, మట్టి పరీక్ష ఆధారంగా ఎరువు సిఫార్సులు, దిగుబడి మెరుగుపరచడం",
+          "requiredDocuments": [
+            "Aadhaar Number",
+            "Survey Number",
+            "Soil Sample (for new tests)"
+          ],
+          "requiredDocumentsInTelugu": [
+            "ఆధార్ నంబర్",
+            "సర్వే నంబర్",
+            "మట్టి నమూనా (కొత్త పరీక్షల కోసం)"
+          ],
+          "difficulty": "medium",
+          "estimatedTime": 15,
+          "isOnlineOnly": false,
+          "process": []
+        },
+        {
+          "id": "apaims_pest",
+          "name": "Pest & Disease Management",
+          "nameInTelugu": "చీడపీడల నిర్వహణ",
+          "description": "Pest surveillance alerts, integrated pest management guidance, and disease identification with treatment recommendations",
+          "descriptionInTelugu": "చీడపీడల నిరీక్షణ హెచ్చరికలు, సమగ్ర చీడపీడల నిర్వహణ మార్గదర్శకత్వం, వ్యాధి గుర్తింపు",
+          "requiredDocuments": [
+            "No documents needed",
+            "Photos of affected crops (for identification)"
+          ],
+          "requiredDocumentsInTelugu": [
+            "పత్రాలు అవసరం లేదు",
+            "ప్రభావిత పంటల ఫోటోలు (గుర్తింపు కోసం)"
+          ],
+          "difficulty": "easy",
+          "estimatedTime": 10,
+          "isOnlineOnly": true,
+          "process": []
+        }
+      ],
+      "officialLogoUrl": "https://apaims.ap.gov.in/images/aplogo.png"
+    }
+  ]
+}
